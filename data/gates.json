@@ -1,0 +1,2189 @@
+[
+ {
+  "id": "QLN-PRND-00",
+  "name": "Andamukkam",
+  "road": "Public Library YMCA Road",
+  "locality": "Andamukkam",
+  "lat": 8.884037,
+  "lon": 76.591496,
+  "km": 17.555,
+  "between": [
+   "QLN",
+   "PRND"
+  ],
+  "tracks": 2,
+  "barrier": "full",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   334544617,
+   5066611357
+  ]
+ },
+ {
+  "id": "QLN-PRND-01",
+  "name": "Cantonment",
+  "road": "Tilery Road",
+  "locality": "Cantonment",
+  "lat": 8.88111,
+  "lon": 76.5971,
+  "km": 18.311,
+  "between": [
+   "QLN",
+   "PRND"
+  ],
+  "tracks": 3,
+  "barrier": "no",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1166511399,
+   5693713639,
+   5975226313
+  ]
+ },
+ {
+  "id": "PRND-IRP-02",
+  "name": "Kappalandi Mukku \u2013 College Junction Level Cross",
+  "road": "College Junction Level Cross",
+  "locality": "Kappalandi Mukku",
+  "lat": 8.879711,
+  "lon": 76.603228,
+  "km": 19.003,
+  "between": [
+   "PRND",
+   "IRP"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   2603200456,
+   5764349282
+  ]
+ },
+ {
+  "id": "PRND-IRP-03",
+  "name": "Kappalandi Mukku \u2013 Parakkottu Kavu Temple Road",
+  "road": "Parakkottu Kavu Temple Road",
+  "locality": "Kappalandi Mukku",
+  "lat": 8.878982,
+  "lon": 76.604941,
+  "km": 19.208,
+  "between": [
+   "PRND",
+   "IRP"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   2622365839,
+   5764349285
+  ]
+ },
+ {
+  "id": "PRND-IRP-04",
+  "name": "Polayathodu \u2013 Polayathoduu - Chayakkadamukku - Kachikkadavu Road",
+  "road": "Polayathoduu - Chayakkadamukku - Kachikkadavu Road",
+  "locality": "Polayathodu",
+  "lat": 8.876934,
+  "lon": 76.608654,
+  "km": 19.675,
+  "between": [
+   "PRND",
+   "IRP"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   2444557374,
+   2620773900
+  ]
+ },
+ {
+  "id": "PRND-IRP-05",
+  "name": "Polayathodu \u2013 Madannada - Eravipuram",
+  "road": "Madannada - Eravipuram",
+  "locality": "Polayathodu",
+  "lat": 8.872849,
+  "lon": 76.615544,
+  "km": 20.558,
+  "between": [
+   "PRND",
+   "IRP"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   2569526690,
+   5764349290
+  ]
+ },
+ {
+  "id": "IRP-MYY-06",
+  "name": "Kappalandi Mukku \u2013 Thattamala-thirumukku road",
+  "road": "Thattamala-thirumukku road",
+  "locality": "Kappalandi Mukku",
+  "lat": 8.863075,
+  "lon": 76.629947,
+  "km": 22.478,
+  "between": [
+   "IRP",
+   "MYY"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   334652535,
+   5764349297
+  ]
+ },
+ {
+  "id": "IRP-MYY-07",
+  "name": "Mevaram",
+  "road": "Kottiyam Mayyanad Road",
+  "locality": "Mevaram",
+  "lat": 8.854203,
+  "lon": 76.637707,
+  "km": 23.798,
+  "between": [
+   "IRP",
+   "MYY"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   334652416,
+   5764349304
+  ]
+ },
+ {
+  "id": "IRP-MYY-08",
+  "name": "Mayyanad \u2013 Vellapilmukk",
+  "road": "Vellapilmukk",
+  "locality": "Mayyanad",
+  "lat": 8.846592,
+  "lon": 76.642528,
+  "km": 24.8,
+  "between": [
+   "IRP",
+   "MYY"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   11042773004,
+   11042779559
+  ]
+ },
+ {
+  "id": "IRP-MYY-09",
+  "name": "Mayyanad #1",
+  "road": "",
+  "locality": "Mayyanad",
+  "lat": 8.841121,
+  "lon": 76.645936,
+  "km": 25.513,
+  "between": [
+   "IRP",
+   "MYY"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5201918002,
+   5201918003
+  ]
+ },
+ {
+  "id": "IRP-MYY-10",
+  "name": "Mayyanad \u2013 Kottiyam mayyanad road",
+  "road": "Kottiyam mayyanad road",
+  "locality": "Mayyanad",
+  "lat": 8.839958,
+  "lon": 76.646593,
+  "km": 25.659,
+  "between": [
+   "IRP",
+   "MYY"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   2486248703,
+   5764349306
+  ]
+ },
+ {
+  "id": "MYY-PVU-11",
+  "name": "Mayyanad #2",
+  "road": "",
+  "locality": "Mayyanad",
+  "lat": 8.832992,
+  "lon": 76.651032,
+  "km": 26.574,
+  "between": [
+   "MYY",
+   "PVU"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   334652219,
+   5764349308
+  ]
+ },
+ {
+  "id": "MYY-PVU-12",
+  "name": "Mayyanad #3",
+  "road": "",
+  "locality": "Mayyanad",
+  "lat": 8.828757,
+  "lon": 76.653697,
+  "km": 27.129,
+  "between": [
+   "MYY",
+   "PVU"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   11232382065
+  ]
+ },
+ {
+  "id": "MYY-PVU-13",
+  "name": "Mayyanad \u2013 MDR",
+  "road": "MDR",
+  "locality": "Mayyanad",
+  "lat": 8.826488,
+  "lon": 76.655177,
+  "km": 27.432,
+  "between": [
+   "MYY",
+   "PVU"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   11232380124
+  ]
+ },
+ {
+  "id": "PVU-KFI-14",
+  "name": "Paravur",
+  "road": "Paripalli-Paravur Road",
+  "locality": "Paravur",
+  "lat": 8.812977,
+  "lon": 76.675111,
+  "km": 30.163,
+  "between": [
+   "PVU",
+   "KFI"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   334651976,
+   5064983940
+  ]
+ },
+ {
+  "id": "KFI-EVA-15",
+  "name": "Edava \u2013 Varkala - Edava - Kappil Bridge Approach Road #1",
+  "road": "Varkala - Edava - Kappil Bridge Approach Road",
+  "locality": "Edava",
+  "lat": 8.764122,
+  "lon": 76.69671,
+  "km": 36.766,
+  "between": [
+   "KFI",
+   "EVA"
+  ],
+  "tracks": 2,
+  "barrier": "full",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   331172538,
+   5764349126
+  ]
+ },
+ {
+  "id": "EVA-VAK-16",
+  "name": "Edava \u2013 Venkulam - Guest House Road",
+  "road": "Venkulam - Guest House Road",
+  "locality": "Edava",
+  "lat": 8.761613,
+  "lon": 76.699702,
+  "km": 37.198,
+  "between": [
+   "EVA",
+   "VAK"
+  ],
+  "tracks": 1,
+  "barrier": "full",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   334641271
+  ]
+ },
+ {
+  "id": "EVA-VAK-17",
+  "name": "Edava \u2013 Varkala - Edava - Kappil Bridge Approach Road #2",
+  "road": "Varkala - Edava - Kappil Bridge Approach Road",
+  "locality": "Edava",
+  "lat": 8.752852,
+  "lon": 76.709606,
+  "km": 38.667,
+  "between": [
+   "EVA",
+   "VAK"
+  ],
+  "tracks": 2,
+  "barrier": "full",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   334641214,
+   5764349140
+  ]
+ },
+ {
+  "id": "EVA-VAK-18",
+  "name": "Varkala \u2013 Varkala-Paripally Road",
+  "road": "Varkala-Paripally Road",
+  "locality": "Varkala",
+  "lat": 8.748161,
+  "lon": 76.716417,
+  "km": 39.581,
+  "between": [
+   "EVA",
+   "VAK"
+  ],
+  "tracks": 2,
+  "barrier": "full",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3930673382,
+   5764349149
+  ]
+ },
+ {
+  "id": "EVA-VAK-19",
+  "name": "Varkala \u2013 Varkala - Parippally - Madathara Road",
+  "road": "Varkala - Parippally - Madathara Road",
+  "locality": "Varkala",
+  "lat": 8.742898,
+  "lon": 76.721637,
+  "km": 40.401,
+  "between": [
+   "EVA",
+   "VAK"
+  ],
+  "tracks": 1,
+  "barrier": "full",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   334641063
+  ]
+ },
+ {
+  "id": "AMY-KVU-20",
+  "name": "Kadakkavoor \u2013 Vakkom Main Road",
+  "road": "Vakkom Main Road",
+  "locality": "Kadakkavoor",
+  "lat": 8.688416,
+  "lon": 76.760884,
+  "km": 48.49,
+  "between": [
+   "AMY",
+   "KVU"
+  ],
+  "tracks": 2,
+  "barrier": "full",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1615612731,
+   5025569642
+  ]
+ },
+ {
+  "id": "AMY-KVU-21",
+  "name": "Kadakkavoor \u2013 Randam Gate Road",
+  "road": "Randam Gate Road",
+  "locality": "Kadakkavoor",
+  "lat": 8.684764,
+  "lon": 76.761527,
+  "km": 48.902,
+  "between": [
+   "AMY",
+   "KVU"
+  ],
+  "tracks": 3,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3931047763,
+   5025569644,
+   5764349060
+  ]
+ },
+ {
+  "id": "CRY-PGZ-22",
+  "name": "Chirayinkeezhu",
+  "road": "chirayinkeezhu-Thiruvananthapuram Road",
+  "locality": "Chirayinkeezhu",
+  "lat": 8.654938,
+  "lon": 76.787817,
+  "km": 53.55,
+  "between": [
+   "CRY",
+   "PGZ"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3930932426,
+   7085543902
+  ]
+ },
+ {
+  "id": "CRY-PGZ-23",
+  "name": "Azhoor \u2013 Manjadimoodu Level cross",
+  "road": "Manjadimoodu Level cross",
+  "locality": "Azhoor",
+  "lat": 8.649563,
+  "lon": 76.790877,
+  "km": 54.237,
+  "between": [
+   "CRY",
+   "PGZ"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1615612504,
+   5764348895
+  ]
+ },
+ {
+  "id": "CRY-PGZ-24",
+  "name": "Azhoor \u2013 Azhoor to Perumathura Road",
+  "road": "Azhoor to Perumathura Road",
+  "locality": "Azhoor",
+  "lat": 8.643377,
+  "lon": 76.797438,
+  "km": 55.234,
+  "between": [
+   "CRY",
+   "PGZ"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1615612486,
+   5764348897
+  ]
+ },
+ {
+  "id": "PGZ-MQU-25",
+  "name": "Azhoor",
+  "road": "",
+  "locality": "Azhoor",
+  "lat": 8.631111,
+  "lon": 76.808255,
+  "km": 57.113,
+  "between": [
+   "PGZ",
+   "MQU"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   6042091675,
+   7071381388
+  ]
+ },
+ {
+  "id": "MQU-KXP-26",
+  "name": "Kadinamkulam",
+  "road": "",
+  "locality": "Kadinamkulam",
+  "lat": 8.611376,
+  "lon": 76.832733,
+  "km": 60.725,
+  "between": [
+   "MQU",
+   "KXP"
+  ],
+  "tracks": 3,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1805290698,
+   5764348917,
+   7459583138
+  ]
+ },
+ {
+  "id": "MQU-KXP-27",
+  "name": "Karichara",
+  "road": "",
+  "locality": "Karichara",
+  "lat": 8.607409,
+  "lon": 76.837424,
+  "km": 61.403,
+  "between": [
+   "MQU",
+   "KXP"
+  ],
+  "tracks": 4,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   11224275503,
+   11224294973,
+   11224736915,
+   11224736947
+  ]
+ },
+ {
+  "id": "MQU-KXP-28",
+  "name": "Karichara \u2013 Karichara Kadavu Road",
+  "road": "Karichara Kadavu Road",
+  "locality": "Karichara",
+  "lat": 8.602066,
+  "lon": 76.842606,
+  "km": 62.232,
+  "between": [
+   "MQU",
+   "KXP"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   2641836427,
+   5764348921
+  ]
+ },
+ {
+  "id": "MQU-KXP-29",
+  "name": "Menamkulam \u2013 Kaniyapuram-Perumathura Road",
+  "road": "Kaniyapuram-Perumathura Road",
+  "locality": "Menamkulam",
+  "lat": 8.588415,
+  "lon": 76.853462,
+  "km": 64.164,
+  "between": [
+   "MQU",
+   "KXP"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1805290547,
+   5764348927
+  ]
+ },
+ {
+  "id": "KXP-KZK-30",
+  "name": "Menamkulam \u2013 St Andrews Road",
+  "road": "St Andrews Road",
+  "locality": "Menamkulam",
+  "lat": 8.580295,
+  "lon": 76.860039,
+  "km": 65.321,
+  "between": [
+   "KXP",
+   "KZK"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3931011760,
+   6344464732
+  ]
+ },
+ {
+  "id": "KXP-KZK-31",
+  "name": "Kazhakkoottam \u2013 Market Road",
+  "road": "Market Road",
+  "locality": "Kazhakkoottam",
+  "lat": 8.562052,
+  "lon": 76.872008,
+  "km": 67.763,
+  "between": [
+   "KXP",
+   "KZK"
+  ],
+  "tracks": 3,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   7511863060,
+   7511863061,
+   7511863062
+  ]
+ },
+ {
+  "id": "KXP-KZK-32",
+  "name": "Kazhakkoottam",
+  "road": "",
+  "locality": "Kazhakkoottam",
+  "lat": 8.555184,
+  "lon": 76.871726,
+  "km": 68.428,
+  "between": [
+   "KXP",
+   "KZK"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   11146087319,
+   11146524217
+  ]
+ },
+ {
+  "id": "KZK-VELI-33",
+  "name": "Kulathoor",
+  "road": "",
+  "locality": "Kulathoor",
+  "lat": 8.543345,
+  "lon": 76.874488,
+  "km": 69.865,
+  "between": [
+   "KZK",
+   "VELI"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3930988245,
+   6344464737
+  ]
+ },
+ {
+  "id": "VELI-TVP-34",
+  "name": "Kochuveli \u2013 Kochuveli Road #1",
+  "road": "Kochuveli Road",
+  "locality": "Kochuveli",
+  "lat": 8.512505,
+  "lon": 76.893383,
+  "km": 74.088,
+  "between": [
+   "VELI",
+   "TVP"
+  ],
+  "tracks": 3,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1053678254,
+   1053678707,
+   3213757038
+  ]
+ },
+ {
+  "id": "VELI-TVP-35",
+  "name": "Kochuveli \u2013 Kochuveli Road #2",
+  "road": "Kochuveli Road",
+  "locality": "Kochuveli",
+  "lat": 8.507475,
+  "lon": 76.899047,
+  "km": 74.947,
+  "between": [
+   "VELI",
+   "TVP"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3213757004,
+   3213757005
+  ]
+ },
+ {
+  "id": "VELI-TVP-36",
+  "name": "Chacka",
+  "road": "Chilakkoor-Vallakkadavu Road",
+  "locality": "Chacka",
+  "lat": 8.49604,
+  "lon": 76.908632,
+  "km": 76.571,
+  "between": [
+   "VELI",
+   "TVP"
+  ],
+  "tracks": 2,
+  "barrier": "full",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   11199162817,
+   11199162818
+  ]
+ },
+ {
+  "id": "VELI-TVP-37",
+  "name": "Pettah",
+  "road": "Moonnammanackal Road",
+  "locality": "Pettah",
+  "lat": 8.496393,
+  "lon": 76.925499,
+  "km": 78.52,
+  "between": [
+   "VELI",
+   "TVP"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   7537277143,
+   7537277144
+  ]
+ },
+ {
+  "id": "TVC-NEM-38",
+  "name": "Thycaud",
+  "road": "",
+  "locality": "Thycaud",
+  "lat": 8.485683,
+  "lon": 76.961249,
+  "km": 82.726,
+  "between": [
+   "TVC",
+   "NEM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3617771916
+  ]
+ },
+ {
+  "id": "TVC-NEM-39",
+  "name": "Thycaud \u2013 Melarannoor-Killipalam Road",
+  "road": "Melarannoor-Killipalam Road",
+  "locality": "Thycaud",
+  "lat": 8.485371,
+  "lon": 76.962792,
+  "km": 82.869,
+  "between": [
+   "TVC",
+   "NEM"
+  ],
+  "tracks": 2,
+  "barrier": "full",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   7482019076,
+   7482019077
+  ]
+ },
+ {
+  "id": "TVC-NEM-40",
+  "name": "Karamana",
+  "road": "Melarannoor Road",
+  "locality": "Karamana",
+  "lat": 8.48509,
+  "lon": 76.966134,
+  "km": 83.239,
+  "between": [
+   "TVC",
+   "NEM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   6265300175
+  ]
+ },
+ {
+  "id": "TVC-NEM-41",
+  "name": "Poojappura",
+  "road": "Poojapura Karamana Road",
+  "locality": "Poojappura",
+  "lat": 8.483581,
+  "lon": 76.969995,
+  "km": 83.716,
+  "between": [
+   "TVC",
+   "NEM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   7482019079
+  ]
+ },
+ {
+  "id": "TVC-NEM-42",
+  "name": "Nemom",
+  "road": "",
+  "locality": "Nemom",
+  "lat": 8.46102,
+  "lon": 77.003048,
+  "km": 88.208,
+  "between": [
+   "TVC",
+   "NEM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   6045444471
+  ]
+ },
+ {
+  "id": "NEM-BRAM-43",
+  "name": "Pallichal #1",
+  "road": "",
+  "locality": "Pallichal",
+  "lat": 8.448438,
+  "lon": 77.014649,
+  "km": 90.127,
+  "between": [
+   "NEM",
+   "BRAM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   6045445000
+  ]
+ },
+ {
+  "id": "NEM-BRAM-44",
+  "name": "Pallichal \u2013 railway collony",
+  "road": "railway collony",
+  "locality": "Pallichal",
+  "lat": 8.444921,
+  "lon": 77.019353,
+  "km": 90.777,
+  "between": [
+   "NEM",
+   "BRAM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   304986502
+  ]
+ },
+ {
+  "id": "NEM-BRAM-45",
+  "name": "Pallichal #2",
+  "road": "",
+  "locality": "Pallichal",
+  "lat": 8.444656,
+  "lon": 77.01984,
+  "km": 90.839,
+  "between": [
+   "NEM",
+   "BRAM"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   304986501,
+   6045445002
+  ]
+ },
+ {
+  "id": "NEM-BRAM-46",
+  "name": "Balaramapuram #1",
+  "road": "",
+  "locality": "Balaramapuram",
+  "lat": 8.440016,
+  "lon": 77.03939,
+  "km": 93.071,
+  "between": [
+   "NEM",
+   "BRAM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   304986491
+  ]
+ },
+ {
+  "id": "NEM-BRAM-47",
+  "name": "Russelpuram \u2013 Balaramapuram-ooruttambalam road",
+  "road": "Balaramapuram-ooruttambalam road",
+  "locality": "Russelpuram",
+  "lat": 8.432072,
+  "lon": 77.050298,
+  "km": 94.567,
+  "between": [
+   "NEM",
+   "BRAM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5297704685
+  ]
+ },
+ {
+  "id": "BRAM-NYY-48",
+  "name": "Russelpuram #1",
+  "road": "",
+  "locality": "Russelpuram",
+  "lat": 8.427087,
+  "lon": 77.054652,
+  "km": 95.3,
+  "between": [
+   "BRAM",
+   "NYY"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   8463776673
+  ]
+ },
+ {
+  "id": "BRAM-NYY-49",
+  "name": "Russelpuram #2",
+  "road": "",
+  "locality": "Russelpuram",
+  "lat": 8.423091,
+  "lon": 77.058473,
+  "km": 95.914,
+  "between": [
+   "BRAM",
+   "NYY"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   9837792856
+  ]
+ },
+ {
+  "id": "BRAM-NYY-50",
+  "name": "Balaramapuram #2",
+  "road": "",
+  "locality": "Balaramapuram",
+  "lat": 8.419146,
+  "lon": 77.067209,
+  "km": 96.977,
+  "between": [
+   "BRAM",
+   "NYY"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   304986474
+  ]
+ },
+ {
+  "id": "BRAM-NYY-51",
+  "name": "Balaramapuram #3",
+  "road": "",
+  "locality": "Balaramapuram",
+  "lat": 8.41881,
+  "lon": 77.067745,
+  "km": 97.046,
+  "between": [
+   "BRAM",
+   "NYY"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   9114975073
+  ]
+ },
+ {
+  "id": "BRAM-NYY-52",
+  "name": "Neyyatinkara #1",
+  "road": "",
+  "locality": "Neyyatinkara",
+  "lat": 8.412991,
+  "lon": 77.077252,
+  "km": 98.338,
+  "between": [
+   "BRAM",
+   "NYY"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   10965928452
+  ]
+ },
+ {
+  "id": "NYY-AMVA-53",
+  "name": "Neyyatinkara #2",
+  "road": "",
+  "locality": "Neyyatinkara",
+  "lat": 8.404264,
+  "lon": 77.092239,
+  "km": 100.208,
+  "between": [
+   "NYY",
+   "AMVA"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   9633532619
+  ]
+ },
+ {
+  "id": "NYY-AMVA-54",
+  "name": "Neyyatinkara #3",
+  "road": "",
+  "locality": "Neyyatinkara",
+  "lat": 8.399683,
+  "lon": 77.097236,
+  "km": 100.958,
+  "between": [
+   "NYY",
+   "AMVA"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5297543932
+  ]
+ },
+ {
+  "id": "AMVA-DAVM-55",
+  "name": "Marayamuttom",
+  "road": "Neyyattinkara-Amaravila-Ottasekharamangalam Road",
+  "locality": "Marayamuttom",
+  "lat": 8.394667,
+  "lon": 77.103895,
+  "km": 101.889,
+  "between": [
+   "AMVA",
+   "DAVM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5297540967
+  ]
+ },
+ {
+  "id": "AMVA-DAVM-56",
+  "name": "Dhanuvachapuram",
+  "road": "",
+  "locality": "Dhanuvachapuram",
+  "lat": 8.387688,
+  "lon": 77.117767,
+  "km": 103.677,
+  "between": [
+   "AMVA",
+   "DAVM"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5297540966
+  ]
+ },
+ {
+  "id": "PASA-KZTW-57",
+  "name": "Kalluketty",
+  "road": "",
+  "locality": "Kalluketty",
+  "lat": 8.331375,
+  "lon": 77.192616,
+  "km": 114.597,
+  "between": [
+   "PASA",
+   "KZTW"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   2617050750
+  ]
+ },
+ {
+  "id": "KZTW-KZT-58",
+  "name": "Marthandam \u2013 Karavilakam Road",
+  "road": "Karavilakam Road",
+  "locality": "Marthandam",
+  "lat": 8.304299,
+  "lon": 77.217649,
+  "km": 119.304,
+  "between": [
+   "KZTW",
+   "KZT"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5289636032
+  ]
+ },
+ {
+  "id": "KZT-PYD-59",
+  "name": "Marthandam",
+  "road": "",
+  "locality": "Marthandam",
+  "lat": 8.296629,
+  "lon": 77.221469,
+  "km": 120.27,
+  "between": [
+   "KZT",
+   "PYD"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   10538709574
+  ]
+ },
+ {
+  "id": "KZT-PYD-60",
+  "name": "Thirunattalam",
+  "road": "Marthandam - Karungal Road",
+  "locality": "Thirunattalam",
+  "lat": 8.293576,
+  "lon": 77.227365,
+  "km": 121.008,
+  "between": [
+   "KZT",
+   "PYD"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5289636045
+  ]
+ },
+ {
+  "id": "PYD-ERL-61",
+  "name": "Thingal Nagar #1",
+  "road": "",
+  "locality": "Thingal Nagar",
+  "lat": 8.216626,
+  "lon": 77.295016,
+  "km": 132.972,
+  "between": [
+   "PYD",
+   "ERL"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   353002215
+  ]
+ },
+ {
+  "id": "PYD-ERL-62",
+  "name": "Thingal Nagar #2",
+  "road": "",
+  "locality": "Thingal Nagar",
+  "lat": 8.215547,
+  "lon": 77.297227,
+  "km": 133.244,
+  "between": [
+   "PYD",
+   "ERL"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   10965867757
+  ]
+ },
+ {
+  "id": "PYD-ERL-63",
+  "name": "Thingal Nagar #3",
+  "road": "",
+  "locality": "Thingal Nagar",
+  "lat": 8.214896,
+  "lon": 77.303924,
+  "km": 133.992,
+  "between": [
+   "PYD",
+   "ERL"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   6045445337,
+   6045445350
+  ]
+ },
+ {
+  "id": "PYD-ERL-64",
+  "name": "Thingal Nagar #4",
+  "road": "",
+  "locality": "Thingal Nagar",
+  "lat": 8.214159,
+  "lon": 77.306285,
+  "km": 134.266,
+  "between": [
+   "PYD",
+   "ERL"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   6045445339,
+   6045445345
+  ]
+ },
+ {
+  "id": "PYD-ERL-65",
+  "name": "Thingal Nagar #5",
+  "road": "",
+  "locality": "Thingal Nagar",
+  "lat": 8.213564,
+  "lon": 77.307718,
+  "km": 134.437,
+  "between": [
+   "PYD",
+   "ERL"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   6045445340,
+   10965867794
+  ]
+ },
+ {
+  "id": "ERL-VRLR-66",
+  "name": "Eraniel #1",
+  "road": "",
+  "locality": "Eraniel",
+  "lat": 8.209993,
+  "lon": 77.321421,
+  "km": 136.021,
+  "between": [
+   "ERL",
+   "VRLR"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5312142426
+  ]
+ },
+ {
+  "id": "ERL-VRLR-67",
+  "name": "Eraniel #2",
+  "road": "",
+  "locality": "Eraniel",
+  "lat": 8.210011,
+  "lon": 77.322779,
+  "km": 136.17,
+  "between": [
+   "ERL",
+   "VRLR"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   10965867627,
+   10965867790
+  ]
+ },
+ {
+  "id": "ERL-VRLR-68",
+  "name": "Manakkarai \u2013 Kandanvillai To Manakkarai Road #1",
+  "road": "Kandanvillai To Manakkarai Road",
+  "locality": "Manakkarai",
+  "lat": 8.2102,
+  "lon": 77.32784,
+  "km": 136.728,
+  "between": [
+   "ERL",
+   "VRLR"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3150203199
+  ]
+ },
+ {
+  "id": "ERL-VRLR-69",
+  "name": "Manakkarai \u2013 Kandanvillai To Manakkarai Road #2",
+  "road": "Kandanvillai To Manakkarai Road",
+  "locality": "Manakkarai",
+  "lat": 8.210521,
+  "lon": 77.328979,
+  "km": 136.859,
+  "between": [
+   "ERL",
+   "VRLR"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3213676538
+  ]
+ },
+ {
+  "id": "ERL-VRLR-70",
+  "name": "Kandanvilai",
+  "road": "",
+  "locality": "Kandanvilai",
+  "lat": 8.212326,
+  "lon": 77.334622,
+  "km": 137.512,
+  "between": [
+   "ERL",
+   "VRLR"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   6045445365
+  ]
+ },
+ {
+  "id": "ERL-VRLR-71",
+  "name": "Karankadu \u2013 Manakkarai to Mottavillai road #1",
+  "road": "Manakkarai to Mottavillai road",
+  "locality": "Karankadu",
+  "lat": 8.21268,
+  "lon": 77.339613,
+  "km": 138.065,
+  "between": [
+   "ERL",
+   "VRLR"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3195209596
+  ]
+ },
+ {
+  "id": "ERL-VRLR-72",
+  "name": "Karankadu \u2013 Manakkarai to Mottavillai road #2",
+  "road": "Manakkarai to Mottavillai road",
+  "locality": "Karankadu",
+  "lat": 8.212689,
+  "lon": 77.340458,
+  "km": 138.158,
+  "between": [
+   "ERL",
+   "VRLR"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   10965867730
+  ]
+ },
+ {
+  "id": "ERL-VRLR-73",
+  "name": "Karankadu \u2013 Manakkarai to Mottavillai road #3",
+  "road": "Manakkarai to Mottavillai road",
+  "locality": "Karankadu",
+  "lat": 8.212688,
+  "lon": 77.341072,
+  "km": 138.225,
+  "between": [
+   "ERL",
+   "VRLR"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   10965865602,
+   10965867810
+  ]
+ },
+ {
+  "id": "ERL-VRLR-74",
+  "name": "Aloor #1",
+  "road": "",
+  "locality": "Aloor",
+  "lat": 8.198138,
+  "lon": 77.362047,
+  "km": 141.096,
+  "between": [
+   "ERL",
+   "VRLR"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1990861889,
+   10965867647
+  ]
+ },
+ {
+  "id": "VRLR-NJT-75",
+  "name": "Aloor #2",
+  "road": "",
+  "locality": "Aloor",
+  "lat": 8.193727,
+  "lon": 77.369042,
+  "km": 142.009,
+  "between": [
+   "VRLR",
+   "NJT"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1990861675,
+   10965867680
+  ]
+ },
+ {
+  "id": "VRLR-NJT-76",
+  "name": "Chunkankadai #1",
+  "road": "",
+  "locality": "Chunkankadai",
+  "lat": 8.190444,
+  "lon": 77.378679,
+  "km": 143.158,
+  "between": [
+   "VRLR",
+   "NJT"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5310403158,
+   10965867805
+  ]
+ },
+ {
+  "id": "VRLR-NJT-77",
+  "name": "Chunkankadai #2",
+  "road": "",
+  "locality": "Chunkankadai",
+  "lat": 8.19341,
+  "lon": 77.399438,
+  "km": 145.485,
+  "between": [
+   "VRLR",
+   "NJT"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   7479595527,
+   10965867721
+  ]
+ },
+ {
+  "id": "VRLR-NJT-78",
+  "name": "Parvathipuram #1",
+  "road": "",
+  "locality": "Parvathipuram",
+  "lat": 8.19418,
+  "lon": 77.404829,
+  "km": 146.085,
+  "between": [
+   "VRLR",
+   "NJT"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   7477846320,
+   10965865571
+  ]
+ },
+ {
+  "id": "VRLR-NJT-79",
+  "name": "Parvathipuram #2",
+  "road": "",
+  "locality": "Parvathipuram",
+  "lat": 8.194812,
+  "lon": 77.407389,
+  "km": 146.339,
+  "between": [
+   "VRLR",
+   "NJT"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   9737701665
+  ]
+ },
+ {
+  "id": "VRLR-NJT-80",
+  "name": "Parvathipuram #3",
+  "road": "",
+  "locality": "Parvathipuram",
+  "lat": 8.196413,
+  "lon": 77.41136,
+  "km": 146.848,
+  "between": [
+   "VRLR",
+   "NJT"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1116703680,
+   10965867620
+  ]
+ },
+ {
+  "id": "NJT-NCJ-81",
+  "name": "Rajakkamangalam #1",
+  "road": "",
+  "locality": "Rajakkamangalam",
+  "lat": 8.201493,
+  "lon": 77.424049,
+  "km": 148.355,
+  "between": [
+   "NJT",
+   "NCJ"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   6045445397,
+   10965867773
+  ]
+ },
+ {
+  "id": "NJT-NCJ-82",
+  "name": "Rajakkamangalam #2",
+  "road": "",
+  "locality": "Rajakkamangalam",
+  "lat": 8.203457,
+  "lon": 77.429122,
+  "km": 148.954,
+  "between": [
+   "NJT",
+   "NCJ"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   353002273
+  ]
+ },
+ {
+  "id": "NJT-NCJ-83",
+  "name": "Rajakkamangalam #3",
+  "road": "",
+  "locality": "Rajakkamangalam",
+  "lat": 8.203573,
+  "lon": 77.42972,
+  "km": 149.022,
+  "between": [
+   "NJT",
+   "NCJ"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1116703649,
+   10965867748
+  ]
+ },
+ {
+  "id": "NJT-NCJ-84",
+  "name": "Vadasery",
+  "road": "",
+  "locality": "Vadasery",
+  "lat": 8.197524,
+  "lon": 77.436709,
+  "km": 150.169,
+  "between": [
+   "NJT",
+   "NCJ"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5284923680,
+   10965867804
+  ]
+ },
+ {
+  "id": "NJT-NCJ-85",
+  "name": "Vadasery \u2013 NH944",
+  "road": "NH944",
+  "locality": "Vadasery",
+  "lat": 8.19187,
+  "lon": 77.438008,
+  "km": 150.824,
+  "between": [
+   "NJT",
+   "NCJ"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   10965867666
+  ]
+ },
+ {
+  "id": "NJT-NCJ-86",
+  "name": "Vadiweeswaram #1",
+  "road": "",
+  "locality": "Vadiweeswaram",
+  "lat": 8.188893,
+  "lon": 77.43943,
+  "km": 151.191,
+  "between": [
+   "NJT",
+   "NCJ"
+  ],
+  "tracks": 1,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5286715289
+  ]
+ },
+ {
+  "id": "NJT-NCJ-87",
+  "name": "Vadiweeswaram #2",
+  "road": "",
+  "locality": "Vadiweeswaram",
+  "lat": 8.184449,
+  "lon": 77.440927,
+  "km": 151.712,
+  "between": [
+   "NJT",
+   "NCJ"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   3862338820,
+   3862338823
+  ]
+ },
+ {
+  "id": "NJT-NCJ-88",
+  "name": "Agastheeswaram #1",
+  "road": "",
+  "locality": "Agastheeswaram",
+  "lat": 8.180008,
+  "lon": 77.442157,
+  "km": 152.223,
+  "between": [
+   "NJT",
+   "NCJ"
+  ],
+  "tracks": 5,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1115478116,
+   3862338795,
+   3862338796,
+   3862338797,
+   13188184076
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-89",
+  "name": "Theroor",
+  "road": "",
+  "locality": "Theroor",
+  "lat": 8.186822,
+  "lon": 77.452381,
+  "km": 153.061,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5285019641,
+   12441608549
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-90",
+  "name": "Agastheeswaram #2",
+  "road": "",
+  "locality": "Agastheeswaram",
+  "lat": 8.172753,
+  "lon": 77.445206,
+  "km": 153.094,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 11,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   10965865593,
+   10965865603,
+   10965867605,
+   10965867621,
+   10965867701,
+   10965867724,
+   10965867755,
+   10965867787,
+   10965867821,
+   10965867845,
+   10965867871
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-91",
+  "name": "Agastheeswaram #3",
+  "road": "",
+  "locality": "Agastheeswaram",
+  "lat": 8.170224,
+  "lon": 77.445631,
+  "km": 153.376,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 7,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   12064116738,
+   12064116739,
+   12064116740,
+   12064116741,
+   12064116742,
+   12064116743,
+   12064116744
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-92",
+  "name": "Agastheeswaram #4",
+  "road": "",
+  "locality": "Agastheeswaram",
+  "lat": 8.167592,
+  "lon": 77.447481,
+  "km": 153.733,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5290509977,
+   5290509978
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-93",
+  "name": "Puthugramam #1",
+  "road": "",
+  "locality": "Puthugramam",
+  "lat": 8.192648,
+  "lon": 77.46154,
+  "km": 154.26,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5285019556,
+   12441608550
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-94",
+  "name": "Agastheeswaram \u2013 Salem - Kochi - Kanyakumari Road",
+  "road": "Salem - Kochi - Kanyakumari Road",
+  "locality": "Agastheeswaram",
+  "lat": 8.162273,
+  "lon": 77.453748,
+  "km": 154.647,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1115472579,
+   10965865578
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-95",
+  "name": "Puthugramam #2",
+  "road": "",
+  "locality": "Puthugramam",
+  "lat": 8.195143,
+  "lon": 77.465529,
+  "km": 154.779,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   353002317,
+   12441608548
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-96",
+  "name": "Kulasekharanputhoor",
+  "road": "Vellamadam - Suchindaram Road",
+  "locality": "Kulasekharanputhoor",
+  "lat": 8.199284,
+  "lon": 77.472094,
+  "km": 155.636,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1116644270,
+   12441608547
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-97",
+  "name": "Marungoor",
+  "road": "Vellamdam Marungoor Road",
+  "locality": "Marungoor",
+  "lat": 8.203368,
+  "lon": 77.476846,
+  "km": 156.332,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1116704108,
+   12441608544
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-98",
+  "name": "Suchindram",
+  "road": "Kakamoor Road",
+  "locality": "Suchindram",
+  "lat": 8.150606,
+  "lon": 77.464591,
+  "km": 156.455,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   1115472323,
+   10965867612
+  ]
+ },
+ {
+  "id": "NCJ-SUCH-99",
+  "name": "Vellamadam",
+  "road": "",
+  "locality": "Vellamadam",
+  "lat": 8.204528,
+  "lon": 77.477961,
+  "km": 156.51,
+  "between": [
+   "NCJ",
+   "SUCH"
+  ],
+  "tracks": 2,
+  "barrier": "",
+  "closeLeadSec": 300,
+  "openLagSec": 120,
+  "verified": false,
+  "osmIds": [
+   5294399830,
+   12441608546
+  ]
+ }
+]

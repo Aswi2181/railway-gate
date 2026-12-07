@@ -1,0 +1,258 @@
+[
+ {
+  "code": "QLN",
+  "name": "Kollam Junction",
+  "lat": 8.8862192,
+  "lon": 76.5954829,
+  "km": 16.994,
+  "offTrackM": 6
+ },
+ {
+  "code": "PRND",
+  "name": "Perinad",
+  "lat": 8.9486074,
+  "lon": 76.6206762,
+  "km": 18.36,
+  "offTrackM": 27
+ },
+ {
+  "code": "IRP",
+  "name": "Eravipuram",
+  "lat": 8.8667939,
+  "lon": 76.6247345,
+  "km": 21.768,
+  "offTrackM": 7
+ },
+ {
+  "code": "MYY",
+  "name": "Mayyanad",
+  "lat": 8.8380291,
+  "lon": 76.6476808,
+  "km": 25.903,
+  "offTrackM": 14
+ },
+ {
+  "code": "PVU",
+  "name": "Paravur",
+  "lat": 8.8151309,
+  "lon": 76.6693434,
+  "km": 29.487,
+  "offTrackM": 8
+ },
+ {
+  "code": "KFI",
+  "name": "Kappil",
+  "lat": 8.7795558,
+  "lon": 76.6792879,
+  "km": 34.03,
+  "offTrackM": 13
+ },
+ {
+  "code": "EVA",
+  "name": "Edavai",
+  "lat": 8.7633333,
+  "lon": 76.6974939,
+  "km": 36.878,
+  "offTrackM": 12
+ },
+ {
+  "code": "VAK",
+  "name": "Varkala Sivagiri",
+  "lat": 8.7406369,
+  "lon": 76.723134,
+  "km": 40.698,
+  "offTrackM": 16
+ },
+ {
+  "code": "AMY",
+  "name": "Akathumuri",
+  "lat": 8.7006789,
+  "lon": 76.7585521,
+  "km": 47.085,
+  "offTrackM": 18
+ },
+ {
+  "code": "KVU",
+  "name": "Kadakavur",
+  "lat": 8.6786987,
+  "lon": 76.7676427,
+  "km": 49.891,
+  "offTrackM": 38
+ },
+ {
+  "code": "CRY",
+  "name": "Chirayinkeezh",
+  "lat": 8.6595556,
+  "lon": 76.7855551,
+  "km": 53.083,
+  "offTrackM": 105
+ },
+ {
+  "code": "PGZ",
+  "name": "Perunguzhi",
+  "lat": 8.6317315,
+  "lon": 76.8081619,
+  "km": 57.113,
+  "offTrackM": 69
+ },
+ {
+  "code": "MQU",
+  "name": "Murukkampuzha",
+  "lat": 8.6131373,
+  "lon": 76.8304901,
+  "km": 60.431,
+  "offTrackM": 26
+ },
+ {
+  "code": "KXP",
+  "name": "Kaniyapuram",
+  "lat": 8.5874032,
+  "lon": 76.854403,
+  "km": 64.352,
+  "offTrackM": 37
+ },
+ {
+  "code": "KZK",
+  "name": "Kazhakuttam",
+  "lat": 8.556815,
+  "lon": 76.8727534,
+  "km": 68.429,
+  "offTrackM": 78
+ },
+ {
+  "code": "VELI",
+  "name": "Veli",
+  "lat": 8.5228086,
+  "lon": 76.8827792,
+  "km": 72.35,
+  "offTrackM": 8
+ },
+ {
+  "code": "TVP",
+  "name": "Thiruvananthapuram Pettah",
+  "lat": 8.4950282,
+  "lon": 76.9317754,
+  "km": 79.069,
+  "offTrackM": 173
+ },
+ {
+  "code": "TVC",
+  "name": "Thiruvananthapuram Central",
+  "lat": 8.4870167,
+  "lon": 76.9526408,
+  "km": 81.679,
+  "offTrackM": 56
+ },
+ {
+  "code": "NEM",
+  "name": "Nemom",
+  "lat": 8.4538721,
+  "lon": 77.0104923,
+  "km": 89.39,
+  "offTrackM": 31
+ },
+ {
+  "code": "BRAM",
+  "name": "Balaramapuram",
+  "lat": 8.429903,
+  "lon": 77.0519047,
+  "km": 94.825,
+  "offTrackM": 46
+ },
+ {
+  "code": "NYY",
+  "name": "Neyyattinkara",
+  "lat": 8.4100639,
+  "lon": 77.0816275,
+  "km": 98.857,
+  "offTrackM": 16
+ },
+ {
+  "code": "AMVA",
+  "name": "Amaravila",
+  "lat": 8.3965301,
+  "lon": 77.1006206,
+  "km": 101.523,
+  "offTrackM": 54
+ },
+ {
+  "code": "DAVM",
+  "name": "Dhanuvachapuram",
+  "lat": 8.3783066,
+  "lon": 77.1258416,
+  "km": 105.069,
+  "offTrackM": 26
+ },
+ {
+  "code": "PASA",
+  "name": "Parassala",
+  "lat": 8.3397236,
+  "lon": 77.165665,
+  "km": 111.344,
+  "offTrackM": 17
+ },
+ {
+  "code": "KZTW",
+  "name": "Kuzhiturai West",
+  "lat": 8.323969,
+  "lon": 77.2087877,
+  "km": 116.58,
+  "offTrackM": 16
+ },
+ {
+  "code": "KZT",
+  "name": "Kuzhiturai",
+  "lat": 8.3013061,
+  "lon": 77.2186619,
+  "km": 119.654,
+  "offTrackM": 13
+ },
+ {
+  "code": "PYD",
+  "name": "Palliyadi",
+  "lat": 8.2658289,
+  "lon": 77.2593995,
+  "km": 125.959,
+  "offTrackM": 18
+ },
+ {
+  "code": "ERL",
+  "name": "Eraniel",
+  "lat": 8.213429,
+  "lon": 77.3076322,
+  "km": 134.437,
+  "offTrackM": 18
+ },
+ {
+  "code": "VRLR",
+  "name": "Viranialur",
+  "lat": 8.1941814,
+  "lon": 77.3680219,
+  "km": 141.878,
+  "offTrackM": 21
+ },
+ {
+  "code": "NJT",
+  "name": "Nagercoil Town",
+  "lat": 8.1996884,
+  "lon": 77.4202391,
+  "km": 147.906,
+  "offTrackM": 32
+ },
+ {
+  "code": "NCJ",
+  "name": "Nagercoil Junction",
+  "lat": 8.174535,
+  "lon": 77.4438789,
+  "km": 152.864,
+  "offTrackM": 43
+ },
+ {
+  "code": "SUCH",
+  "name": "Suchindram",
+  "lat": 8.1492793,
+  "lon": 77.4665801,
+  "km": 156.71,
+  "offTrackM": 18
+ }
+]

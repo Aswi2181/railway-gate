@@ -1,0 +1,24 @@
+{
+  "name": "trivandrum-gate-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3100 -H 0.0.0.0",
+    "build": "next build",
+    "start": "next start",
+    "data": "python3 scripts/build_data.py",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "next": "15.5.4",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5",
+    "vercel": "^62.7.0"
+  }
+}

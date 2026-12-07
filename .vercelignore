@@ -1,0 +1,11 @@
+node_modules
+.next
+.cache
+tests
+scripts
+*.tsbuildinfo
+
+# Secrets never travel with the code. The key is set in Vercel's own
+# environment settings instead, where it is stored encrypted.
+.env
+.env.*

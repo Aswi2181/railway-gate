@@ -1,0 +1,23 @@
+{
+  "note": [
+    "Stations whose live arrivals board we are willing to spend a call on.",
+    "A board only lists trains that STOP there, so a small halt is almost",
+    "useless: Pettah showed 3 trains in 8 hours while Trivandrum Central",
+    "showed 32. A train's delay barely changes over 20 km, so reading it at a",
+    "nearby busy station is both cheaper and more useful.",
+    "Counts below were measured on 2026-10-05 over an 8 hour window.",
+    "Every gate uses the nearest station in this list, so all the Trivandrum",
+    "gates share one board and one cached call."
+  ],
+  "stations": [
+    { "code": "QLN", "name": "Kollam Junction", "trainsSeen": 48, "withDelay": 13 },
+    { "code": "VAK", "name": "Varkala Sivagiri", "trainsSeen": 27, "withDelay": 7 },
+    { "code": "TVC", "name": "Thiruvananthapuram Central", "trainsSeen": 32, "withDelay": 10 },
+    { "code": "NYY", "name": "Neyyattinkara", "trainsSeen": 12, "withDelay": 4 },
+    { "code": "NCJ", "name": "Nagercoil Junction", "trainsSeen": 21, "withDelay": 5 }
+  ],
+  "rejected": [
+    { "code": "TVP", "name": "Thiruvananthapuram Pettah", "trainsSeen": 3 },
+    { "code": "VELI", "name": "Veli", "trainsSeen": 3 }
+  ]
+}
