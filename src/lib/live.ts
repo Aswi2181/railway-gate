@@ -216,9 +216,10 @@ export async function fetchDelays(stationCode: string): Promise<Delays> {
     cache.set(stationCode, { at: now, value });
     return value;
   } catch (err) {
+    console.error(`[live] ${stationCode} board failed:`, err);
     return {
       station: stationCode, delays: {}, runDays: {}, fetchedAt: now, cached: false,
-      source: `live feed unreachable (${(err as Error).message}) - using planned times`,
+      source: "live feed unreachable - using planned times",
     };
   }
 }

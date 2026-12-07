@@ -36,8 +36,9 @@ export const kmByCode: Record<string, number> = Object.fromEntries(
   stations.map((s) => [s.code, s.km]),
 );
 
-export const gateById: Record<string, Gate> = Object.fromEntries(
-  gates.map((g) => [g.id, g]),
+export const gateById: Record<string, Gate | undefined> = Object.assign(
+  Object.create(null),
+  Object.fromEntries(gates.map((g) => [g.id, g])),
 );
 
 /** Straight-line distance in km between two map points. */
